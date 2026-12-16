@@ -60,8 +60,8 @@ def main():
         "SUPERWIDE, the Tokovinin Multiple Star Catalog, Jimenez-Esteban et al. (2019), and SIMBAD binary types—"
         "removed 341 previously listed pairs, leaving 13 pairs across 11 physical systems. Nine binaries and two "
         "resolved hierarchical triples (J18569+4926 and J00388+3813) have zero matches in all nine catalogs. "
-        "All 11 systems show tight proper-motion agreement (Harshaw ratio rPM <= 0.0374) and clear counterparts "
-        "in Pan-STARRS1 r-band archival images. Their J2000.0 coordinates and Gaia DR4 identifiers are provided "
+        "All 11 systems show tight proper-motion agreement (Harshaw ratio rPM <= 0.0374) and archival Pan-STARRS1 "
+        "r-band image confirmations. Their J2000.0 coordinates and Gaia DR4 identifiers are provided "
         "here for inclusion in the WDS."
     )
 
@@ -158,7 +158,7 @@ def main():
     )
 
     data_avail_1 = "All analysis scripts, catalog tables, and Pan-STARRS1 cutout images are available at https://github.com/Jimit21/gaia-dr4-cpm-double-stars."
-    data_avail_2 = "Archival data release and machine-readable tables: [Zenodo DOI placeholder] (CC-BY-4.0)."
+    data_avail_2 = "Archival data release and machine-readable tables: https://doi.org/10.5281/zenodo.25302382 (v1.0.0: https://doi.org/10.5281/zenodo.25302383) (CC-BY-4.0)."
     ack_text = (
         "This study uses data from ESA Gaia DR3 and DR4, the USNO Washington Double Star Catalog, CDS VizieR, "
         "SIMBAD, and Pan-STARRS1. Generative AI tools assisted with Python script drafting, table formatting, and "
@@ -306,7 +306,7 @@ def main():
 \maketitle
 
 \begin{abstract}
-This paper reports astrometric and photometric measurements for 11 previously uncatalogued common-proper-motion (CPM) double and triple star systems found in ESA Gaia Data Release 4 (DR4). Starting from 24,318 stars across 14 mid-latitude fields ($10.0 \le G \le 17.5$, parallax $\ge 2.5$\,mas, parallax/error $\ge 15$, total proper motion $\ge 15$\,mas\,yr$^{-1}$, RUWE $\le 1.4$), I paired stars separated by $2.0''$ to $20.0''$ within a projected separation of 4,000\,AU. That search yielded 354 bound CPM pairs. Cross-matching against nine double-star and wide-binary catalogs---the live USNO Washington Double Star (WDS) summary file, VizieR \texttt{B/wds/wds}, El-Badry et al.\ (2021), El-Badry \& Rix (2018), Tian et al.\ (2020), SUPERWIDE, the Tokovinin Multiple Star Catalog, Jim\'enez-Esteban et al.\ (2019), and SIMBAD binary types---removed 341 previously listed pairs, leaving 13 pairs across 11 physical systems. Nine binaries and two resolved hierarchical triples (\texttt{J18569+4926} and \texttt{J00388+3813}) have zero matches in all nine catalogs. All 11 systems show tight proper-motion agreement (Harshaw ratio $r_{\mathrm{PM}} \le 0.0374$) and clear counterparts in Pan-STARRS1 $r$-band archival images. Their J2000.0 coordinates and Gaia DR4 identifiers are provided here for inclusion in the WDS.
+This paper reports astrometric and photometric measurements for 11 previously uncatalogued common-proper-motion (CPM) double and triple star systems found in ESA Gaia Data Release 4 (DR4). Starting from 24,318 stars across 14 mid-latitude fields ($10.0 \le G \le 17.5$, parallax $\ge 2.5$\,mas, parallax/error $\ge 15$, total proper motion $\ge 15$\,mas\,yr$^{-1}$, RUWE $\le 1.4$), I paired stars separated by $2.0''$ to $20.0''$ within a projected separation of 4,000\,AU. That search yielded 354 bound CPM pairs. Cross-matching against nine double-star and wide-binary catalogs---the live USNO Washington Double Star (WDS) summary file, VizieR \texttt{B/wds/wds}, El-Badry et al.\ (2021), El-Badry \& Rix (2018), Tian et al.\ (2020), SUPERWIDE, the Tokovinin Multiple Star Catalog, Jim\'enez-Esteban et al.\ (2019), and SIMBAD binary types---removed 341 previously listed pairs, leaving 13 pairs across 11 physical systems. Nine binaries and two resolved hierarchical triples (\texttt{J18569+4926} and \texttt{J00388+3813}) have zero matches in all nine catalogs. All 11 systems show tight proper-motion agreement (Harshaw ratio $r_{\mathrm{PM}} \le 0.0374$) and archival Pan-STARRS1 $r$-band image confirmations. Their J2000.0 coordinates and Gaia DR4 identifiers are provided here for inclusion in the WDS.
 \end{abstract}
 
 \section{Target Selection and Catalog Checks}
@@ -374,7 +374,7 @@ To check every pair visually, I downloaded $30'' \times 30''$ Pan-STARRS1 $r$-ba
 
 \section*{Data Availability}
 All analysis scripts, catalog tables, and Pan-STARRS1 cutout images are available at \url{https://github.com/Jimit21/gaia-dr4-cpm-double-stars}.\\
-Archival data release and machine-readable tables: [Zenodo DOI placeholder] (CC-BY-4.0).
+Archival data release and machine-readable tables: \url{https://doi.org/10.5281/zenodo.25302382} (v1.0.0: \url{https://doi.org/10.5281/zenodo.25302383}) (CC-BY-4.0).
 
 \section*{Acknowledgements and AI Disclosure}
 """ + ack_text + r"""

@@ -1,5 +1,7 @@
 # Gaia DR4 Uncatalogued Common-Proper-Motion Double and Triple Star Systems
 
+[![DOI](https://zenodo.org/badge/github/1499589211.svg)](https://doi.org/10.5281/zenodo.25302382)
+
 Astrometric, photometric, and archival imaging release accompanying the *Journal of Double Star Observations (JDSO)* manuscript:
 > **Eleven Uncatalogued Common-Proper-Motion Double and Triple Star Systems from Gaia DR4**  
 > Jimit Rajeshkumar Pandya (ORCID: [0009-0009-0458-5142](https://orcid.org/0009-0009-0458-5142))
