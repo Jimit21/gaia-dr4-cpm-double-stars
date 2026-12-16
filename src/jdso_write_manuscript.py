@@ -403,6 +403,8 @@ Archival data release and machine-readable tables: \url{https://doi.org/10.5281/
     for sec in doc.sections:
         sec.left_margin = Inches(0.6)
         sec.right_margin = Inches(0.6)
+        sec.top_margin = Inches(0.6)
+        sec.bottom_margin = Inches(0.6)
     h0 = doc.add_heading(title_str, level=0)
     h0.alignment = WD_ALIGN_PARAGRAPH.CENTER
 
@@ -472,16 +474,25 @@ Archival data release and machine-readable tables: \url{https://doi.org/10.5281/
 
     doc.add_heading("2. Kinematics, Individual Systems, and Archival Images", level=1)
     doc.add_paragraph(sec2_intro)
+
+    p_fig1 = doc.add_paragraph()
+    p_fig1.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p_fig1.paragraph_format.keep_with_next = True
+    p_fig1.paragraph_format.space_after = Pt(4)
+    p_fig1.add_run().add_picture(str(PLOTS_DIR / "jdso_cmd_rpm.png"), width=Inches(6.2))
+    p_c1 = doc.add_paragraph(fig1_caption)
+    p_c1.alignment = WD_ALIGN_PARAGRAPH.CENTER
+
     doc.add_paragraph(sec2_notes_intro)
     for note_txt in (note_22434, note_22422, note_18569, note_00388, note_border):
         doc.add_paragraph(note_txt, style="List Bullet")
     doc.add_paragraph(sec2_img)
 
-    doc.add_picture(str(PLOTS_DIR / "jdso_cmd_rpm.png"), width=Inches(6.4))
-    p_c1 = doc.add_paragraph(fig1_caption)
-    p_c1.alignment = WD_ALIGN_PARAGRAPH.CENTER
-
-    doc.add_picture(str(PLOTS_DIR / "jdso_highlight_plate.png"), width=Inches(6.0))
+    p_fig2 = doc.add_paragraph()
+    p_fig2.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p_fig2.paragraph_format.keep_with_next = True
+    p_fig2.paragraph_format.space_after = Pt(4)
+    p_fig2.add_run().add_picture(str(PLOTS_DIR / "jdso_highlight_plate.png"), width=Inches(5.3))
     p_c2 = doc.add_paragraph(fig2_caption)
     p_c2.alignment = WD_ALIGN_PARAGRAPH.CENTER
 
