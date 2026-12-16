@@ -1,5 +1,6 @@
 \documentclass[11pt]{article}
 \usepackage[margin=0.75in]{geometry}
+\usepackage{mathptmx}
 \usepackage{booktabs}
 \usepackage{graphicx}
 \usepackage{hyperref}
@@ -22,58 +23,102 @@ I queried \texttt{gaiadr4.gaia\_source} across 14 non-overlapping Northern field
 
 To make sure none of these pairs were already catalogued, I checked every candidate against VizieR \texttt{B/wds/wds} ($25''$ radius, removing 56 pairs), El-Badry et al.\ (2021, $15''$, removing 264 pairs), and El-Badry \& Rix (2018), Tian et al.\ (2020), and SIMBAD binary classifications ($15''$, removing 21 pairs). That left 13 pairs belonging to 11 physical systems (9 binaries and 2 triples). I then checked all 11 systems against the live USNO WDS summary file (\texttt{wdsweb\_summ2.txt}, 157,994 entries, $25''$ radius), Hartman \& L\'epine (2020) SUPERWIDE ($20''$), the Tokovinin Multiple Star Catalog ($20''$), and Jim\'enez-Esteban et al.\ (2019, $20''$). All four extra checks returned zero hits.
 
-Table~\ref{tab:main} lists the Gaia DR4 astrometry (epoch J2017.5), J2000.0 positions (propagated back by 17.5\,yr using Gaia DR4 proper motions), and calculated binding parameters for the 11 systems. Table~\ref{tab:ids} gives the exact 19-digit Gaia DR4 \texttt{source\_id} and RUWE for every component, along with the inner sub-arcsecond measurements for the two triples.
+Table~\ref{tab:pos} lists the Gaia DR4 astrometry (epoch J2017.5), J2000.0 positions, and $G$-band photometry. Table~\ref{tab:kin} summarizes the parallaxes, proper motions, and binding kinematics. Table~\ref{tab:ids} lists the exact 19-digit Gaia DR4 \texttt{source\_id} and RUWE for all 24 components and the inner sub-arcsecond triple pairs.
 
 \begin{table}[h]
 \centering
-\caption{Astrometry and Kinematics of the 11 Uncatalogued Gaia DR4 Systems (J2017.5 astrometry; J2000.0 positions).}
-\label{tab:main}
-\scriptsize
-\begin{tabular}{llrrrrrrrrrrrr}
+\caption{Positions, Photometry, and Relative Astrometry (J2017.5; J2000.0 Coordinates).}
+\label{tab:pos}
+\small
+\begin{tabular}{llrrrrrr}
 \toprule
-J2000 ID & Config & $\alpha_{2000}$ & $\delta_{2000}$ & $G_A$ & $G_B$ & $\rho$ ($''$) & PA ($^\circ$) & $\varpi_A$ & $\mu$ & $r_{\mathrm{PM}}$ & $s$ (AU) & $\Delta v_\perp$ (km/s) & $v_{\mathrm{esc}}$ \\
+J2000 ID & Config & $\alpha_{2000}$ & $\delta_{2000}$ & $G_A$ & $G_B$ & $\rho$ ($''$) & PA ($^\circ$) \\
 \midrule
-J22434+2751 & Binary & 340.85961 & +27.85014 & 13.19 & 17.15 & 2.212 & 165.2 & 5.23 & 74.0 & 0.015 & 417 & 0.97$\pm$0.03 & 1.94 \\
-J18569+4926 & Triple & 284.23448 & +49.43812 & 13.45 & 13.78 & 3.447 & 290.7 & 4.22 & 71.7 & 0.008 & 818 & 0.61$\pm$0.01 & 2.11 \\
-J00388+3813 & Triple & 9.69927 & +38.22156 & 12.76 & 16.78 & 5.970 & 135.0 & 3.04 & 68.4 & 0.007 & 1969 & 0.73$\pm$0.04 & 1.38 \\
-J18463+4638 & Binary & 281.58707 & +46.63509 & 10.20 & 16.59 & 3.894 & 47.9 & 3.28 & 48.9 & 0.028 & 1180 & 1.98$\pm$0.14 & 1.69 \\
-J22422+2603 & Binary & 340.56024 & +26.05312 & 11.18 & 17.45 & 2.464 & 46.0 & 3.22 & 45.3 & 0.006 & 776 & 0.41$\pm$0.11 & 1.84 \\
-J07013+3244 & Binary & 105.31720 & +32.73788 & 13.89 & 14.57 & 4.194 & 252.9 & 6.55 & 38.3 & 0.023 & 642 & 0.65$\pm$0.02 & 1.70 \\
-J07406+4217 & Binary & 115.16119 & +42.27675 & 14.81 & 16.67 & 5.884 & 195.3 & 3.58 & 37.3 & 0.025 & 1642 & 1.25$\pm$0.04 & 1.02 \\
-J07211+2233 & Binary & 110.26991 & +22.54227 & 16.07 & 17.08 & 2.714 & 225.5 & 4.47 & 24.8 & 0.009 & 590 & 0.23$\pm$0.07 & 1.36 \\
-J18406+5534 & Binary & 280.14549 & +55.55922 & 16.33 & 16.67 & 6.239 & 350.9 & 4.57 & 23.6 & 0.006 & 1379 & 0.16$\pm$0.03 & 0.90 \\
-J07231+2350 & Binary & 110.78116 & +23.83601 & 11.84 & 16.58 & 2.842 & 32.4 & 3.67 & 20.7 & 0.026 & 778 & 0.71$\pm$0.04 & 1.76 \\
-J04069+2613 & Binary & 61.72614 & +26.21974 & 11.41 & 16.71 & 2.065 & 201.8 & 4.64 & 15.6 & 0.037 & 449 & 0.60$\pm$0.23 & 2.22 \\
+J22434+2751 & Binary & 340.85961 & +27.85014 & 13.19 & 17.15 & 2.212 & 165.2 \\
+J18569+4926 & Triple & 284.23448 & +49.43812 & 13.45 & 13.78 & 3.447 & 290.7 \\
+J00388+3813 & Triple & 9.69927 & +38.22156 & 12.76 & 16.78 & 5.970 & 135.0 \\
+J18463+4638 & Binary & 281.58707 & +46.63509 & 10.20 & 16.59 & 3.894 & 47.9 \\
+J22422+2603 & Binary & 340.56024 & +26.05312 & 11.18 & 17.45 & 2.464 & 46.0 \\
+J07013+3244 & Binary & 105.31720 & +32.73788 & 13.89 & 14.57 & 4.194 & 252.9 \\
+J07406+4217 & Binary & 115.16119 & +42.27675 & 14.81 & 16.67 & 5.884 & 195.3 \\
+J07211+2233 & Binary & 110.26991 & +22.54227 & 16.07 & 17.08 & 2.714 & 225.5 \\
+J18406+5534 & Binary & 280.14549 & +55.55922 & 16.33 & 16.67 & 6.239 & 350.9 \\
+J07231+2350 & Binary & 110.78116 & +23.83601 & 11.84 & 16.58 & 2.842 & 32.4 \\
+J04069+2613 & Binary & 61.72614 & +26.21974 & 11.41 & 16.71 & 2.065 & 201.8 \\
 \bottomrule
 \end{tabular}
 \end{table}
 
 \begin{table}[h]
 \centering
-\caption{Gaia DR4 Component Identifiers and Inner Triple Measurements.}
-\label{tab:ids}
-\scriptsize
-\begin{tabular}{lllllll}
+\caption{Parallaxes, Proper Motions, and Projected Binding Kinematics.}
+\label{tab:kin}
+\small
+\begin{tabular}{lrrrrrrr}
 \toprule
-J2000 ID & Config & Gaia DR4 \texttt{source\_id} A (or Aa) & Gaia DR4 \texttt{source\_id} Ab & Gaia DR4 \texttt{source\_id} B & DR4 RUWE & Inner Pair (Aa,Ab) \\
+J2000 ID & $\varpi_A$ (mas) & $\mu$ (mas/yr) & $r_{\mathrm{PM}}$ & $s$ (AU) & $\Delta v_\perp$ (km/s) & $v_{\mathrm{esc}}$ (km/s) & $\Delta v_\perp/v_{\mathrm{esc}}$ \\
 \midrule
-J22434+2751 & Binary & 1887053053264790272 & --- & 1887052675308287872 & 0.989 / 1.121 & --- \\
-J18569+4926 & Triple & 2132203803629789952 & 2132203807926553728 & 2132204014084983680 & 1.111 / 1.102 / 0.994 & 0.3025$''$ at 126.0$^\circ$ \\
-J00388+3813 & Triple & 368293449927988096 & 368293449927234688 & 368293449927988480 & 1.221 / 1.182 / 0.940 & 0.2419$''$ at 225.3$^\circ$ \\
-J18463+4638 & Binary & 2119190331898329088 & --- & 2119190331898328960 & 0.933 / 1.257 & --- \\
-J22422+2603 & Binary & 1877680060234017152 & --- & 1877680060234017024 & 1.015 / 1.092 & --- \\
-J07013+3244 & Binary & 890914072758335104 & --- & 890914072758335232 & 1.009 / 1.157 & --- \\
-J07406+4217 & Binary & 924953406565163520 & --- & 924953406565580032 & 1.045 / 1.004 & --- \\
-J07211+2233 & Binary & 866236839942314368 & --- & 866236839940405632 & 1.036 / 1.391 & --- \\
-J18406+5534 & Binary & 2147786636470610048 & --- & 2147786636471137280 & 0.993 / 1.085 & --- \\
-J07231+2350 & Binary & 869831860711461888 & --- & 869831865007938560 & 0.955 / 1.128 & --- \\
-J04069+2613 & Binary & 162571182243623552 & --- & 162571182242253440 & 1.057 / 1.381 & --- \\
+J22434+2751 & 5.23 & 74.0 & 0.0145 & 417 & 0.97$\pm$0.03 & 1.94 & 0.501 \\
+J18569+4926 & 4.22 & 71.7 & 0.0076 & 818 & 0.61$\pm$0.01 & 2.11 & 0.290 \\
+J00388+3813 & 3.04 & 68.4 & 0.0068 & 1969 & 0.73$\pm$0.04 & 1.38 & 0.533 \\
+J18463+4638 & 3.28 & 48.9 & 0.0277 & 1180 & 1.98$\pm$0.14 & 1.69 & 1.169 \\
+J22422+2603 & 3.22 & 45.3 & 0.0061 & 776 & 0.41$\pm$0.11 & 1.84 & 0.224 \\
+J07013+3244 & 6.55 & 38.3 & 0.0232 & 642 & 0.65$\pm$0.02 & 1.70 & 0.383 \\
+J07406+4217 & 3.58 & 37.3 & 0.0252 & 1642 & 1.25$\pm$0.04 & 1.02 & 1.217 \\
+J07211+2233 & 4.47 & 24.8 & 0.0091 & 590 & 0.23$\pm$0.07 & 1.36 & 0.171 \\
+J18406+5534 & 4.57 & 23.6 & 0.0064 & 1379 & 0.16$\pm$0.03 & 0.90 & 0.176 \\
+J07231+2350 & 3.67 & 20.7 & 0.0258 & 778 & 0.71$\pm$0.04 & 1.76 & 0.403 \\
+J04069+2613 & 4.64 & 15.6 & 0.0374 & 449 & 0.60$\pm$0.23 & 2.22 & 0.272 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{Gaia DR4 Component Identifiers, RUWE, and Inner Triple Pairs.}
+\label{tab:ids}
+\small
+\begin{tabular}{lllrl}
+\toprule
+J2000 ID & Comp & Gaia DR4 \texttt{source\_id} & DR4 RUWE & Inner Pair (Aa,Ab) \\
+\midrule
+J22434+2751 & A & 1887053053264790272 & 0.989 & --- \\
+J22434+2751 & B & 1887052675308287872 & 1.121 & --- \\
+J18569+4926 & Aa & 2132203803629789952 & 1.111 & 0.3025$''$ at 126.0$^\circ$ (71.8\,AU) \\
+J18569+4926 & Ab & 2132203807926553728 & 1.102 & 0.3025$''$ at 126.0$^\circ$ (71.8\,AU) \\
+J18569+4926 & B & 2132204014084983680 & 0.994 & --- \\
+J00388+3813 & Aa & 368293449927988096 & 1.221 & 0.2419$''$ at 225.3$^\circ$ (80.2\,AU) \\
+J00388+3813 & Ab & 368293449927234688 & 1.182 & 0.2419$''$ at 225.3$^\circ$ (80.2\,AU) \\
+J00388+3813 & B & 368293449927988480 & 0.940 & --- \\
+J18463+4638 & A & 2119190331898329088 & 0.933 & --- \\
+J18463+4638 & B & 2119190331898328960 & 1.257 & --- \\
+J22422+2603 & A & 1877680060234017152 & 1.015 & --- \\
+J22422+2603 & B & 1877680060234017024 & 1.092 & --- \\
+J07013+3244 & A & 890914072758335104 & 1.009 & --- \\
+J07013+3244 & B & 890914072758335232 & 1.157 & --- \\
+J07406+4217 & A & 924953406565163520 & 1.045 & --- \\
+J07406+4217 & B & 924953406565580032 & 1.004 & --- \\
+J07211+2233 & A & 866236839942314368 & 1.036 & --- \\
+J07211+2233 & B & 866236839940405632 & 1.391 & --- \\
+J18406+5534 & A & 2147786636470610048 & 0.993 & --- \\
+J18406+5534 & B & 2147786636471137280 & 1.085 & --- \\
+J07231+2350 & A & 869831860711461888 & 0.955 & --- \\
+J07231+2350 & B & 869831865007938560 & 1.128 & --- \\
+J04069+2613 & A & 162571182243623552 & 1.057 & --- \\
+J04069+2613 & B & 162571182242253440 & 1.381 & --- \\
 \bottomrule
 \end{tabular}
 \end{table}
 
 \section{Kinematics, Individual Systems, and Archival Images}
 For each system, I computed Harshaw's (2016) proper-motion ratio $r_{\mathrm{PM}} = |\vec{\mu}_A - \vec{\mu}_B| / \max(\mu_A, \mu_B)$, the plane-of-sky relative velocity $\Delta v_\perp = 4.74047\,\Delta\mu / \varpi_{\mathrm{mean}}$ with propagated Gaia DR4 proper-motion and parallax errors, and the projected escape velocity $v_{\mathrm{esc}} = \sqrt{2 G M_{\mathrm{tot}} / s}$. Component masses were estimated from an empirical main-sequence Gaia $M_G$ relation, except for the red giant BD+46~2548 (\texttt{J18463+4638 A}), where I adopted $M_A \approx 1.50\,M_\odot$. All 11 systems have $r_{\mathrm{PM}}$ between $0.0061$ and $0.0374$ (well inside Harshaw Class A, $r_{\mathrm{PM}} < 0.20$), and 9 of the 11 systems strictly satisfy $\Delta v_\perp / v_{\mathrm{esc}} < 1.0$ ($0.171$ to $0.533$), confirming that they are gravitationally bound (Figure~\ref{fig:cmd}).
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.95\linewidth]{plots/jdso_cmd_rpm.png}
+\caption{Gaia DR4 color-magnitude diagram (left) and Harshaw $r_{\mathrm{PM}}$ versus projected separation (right) for the 11 systems.}
+\label{fig:cmd}
+\end{figure}
 
 Five systems show specific features in Gaia DR3 and DR4 diagnostics:
 \begin{itemize}
@@ -88,21 +133,14 @@ To check every pair visually, I downloaded $30'' \times 30''$ Pan-STARRS1 $r$-ba
 
 \begin{figure}[h]
 \centering
-\includegraphics[width=0.95\linewidth]{plots/jdso_cmd_rpm.png}
-\caption{Gaia DR4 color-magnitude diagram (left) and Harshaw $r_{\mathrm{PM}}$ versus projected separation (right) for the 11 systems.}
-\label{fig:cmd}
-\end{figure}
-
-\begin{figure}[h]
-\centering
-\includegraphics[width=0.92\linewidth]{plots/jdso_highlight_plate.png}
+\includegraphics[width=0.72\linewidth]{plots/jdso_highlight_plate.png}
 \caption{Pan-STARRS1 $r$-band $30'' \times 30''$ archival cutouts (North up, East left) for J07013+3244, J07406+4217, J18569+4926, and J18406+5534. For the triple system J18569+4926, the overlapping blue and green circles mark the $0.30''$ inner pair (Aa, Ab), which is resolved by Gaia DR4 but blended inside the $\sim 1''$ ground-based Pan-STARRS1 seeing.}
 \label{fig:plate}
 \end{figure}
 
 \section*{Data Availability}
 All analysis scripts, catalog tables, and Pan-STARRS1 cutout images are available at \url{https://github.com/Jimit21/gaia-dr4-cpm-double-stars}.\\
-Archival data release and machine-readable tables: \url{https://doi.org/10.5281/zenodo.25302382} (v1.0.0: \url{https://doi.org/10.5281/zenodo.25302383}) (CC-BY-4.0).
+Archival data release and machine-readable tables: \url{https://doi.org/10.5281/zenodo.25302382} (v1.0.0: \url{https://doi.org/10.5281/zenodo.25302383}, CC-BY-4.0).
 
 \section*{Acknowledgements and AI Disclosure}
 This study uses data from ESA Gaia DR3 and DR4, the USNO Washington Double Star Catalog, CDS VizieR, SIMBAD, and Pan-STARRS1. Generative AI tools assisted with Python script drafting, table formatting, and English editing under the author's supervision; all archive queries, catalog cross-matches, error calculations, and cutout inspections were run against public archives and checked by the author.
@@ -113,7 +151,7 @@ This study uses data from ESA Gaia DR3 and DR4, the USNO Washington Double Star 
 \bibitem{gaia2026} Gaia Collaboration 2026, Gaia Data Release 4
 \bibitem{harshaw2016} Harshaw, R. 2016, JDSO, 12, 388
 \bibitem{hartman2020} Hartman, Z. D., \& L\'epine, S. 2020, ApJS, 247, 66
-\bibitem{je2019} Jim\'enez-Esteban, F. M., et al. 2019, AJ, 157, 78
+\bibitem{je2019} Jim\'enez-Esteban, F. M., Solano, E., \& Rodrigo, C. 2019, AJ, 157, 78
 \bibitem{mason2001} Mason, B. D., et al. 2001, AJ, 122, 3466
 \bibitem{tian2020} Tian, H.-J., et al. 2020, ApJS, 246, 4
 \bibitem{tokovinin2018} Tokovinin, A. 2018, ApJS, 235, 6

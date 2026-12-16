@@ -37,6 +37,8 @@ import astropy.units as u
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+plt.rcParams["font.family"] = "serif"
+plt.rcParams["font.serif"] = ["Times New Roman", "DejaVu Serif"]
 import numpy as np
 import pandas as pd
 import requests
@@ -303,15 +305,17 @@ def render_all_cutouts_and_plate(df: pd.DataFrame, dr4_map: dict[int, dict]) -> 
             wcs = WCS(hdul[0].header, naxis=2)
         ax = fig.add_subplot(2, 2, idx, projection=wcs)
         plot_single_cutout(ax, row, dr4_map, fp, show_axes_labels=True, compact=True)
-    fig.suptitle("Selected Gaia DR4 Common-Proper-Motion Discoveries (Pan-STARRS1 r-band, 30\" x 30\")", fontsize=12.5, fontweight="bold")
-    fig.tight_layout(rect=[0, 0, 1, 0.97])
-    fig.savefig(PLOTS_DIR / "jdso_highlight_plate.png", dpi=160)
+        ax.coords[0].set_ticks(number=4)
+    fig.suptitle("Selected Gaia DR4 Common-Proper-Motion Discoveries (Pan-STARRS1 r-band, 30\" x 30\")", fontsize=12.5, fontweight="bold", y=0.985)
+    fig.tight_layout(rect=[0, 0, 1, 0.965])
+    fig.subplots_adjust(hspace=0.22, wspace=0.18)
+    fig.savefig(PLOTS_DIR / "jdso_highlight_plate.png", dpi=300, bbox_inches="tight", pad_inches=0.06)
     plt.close(fig)
     print("[PLATE] Saved outputs/plots/jdso_highlight_plate.png")
 
 
 def render_polished_cmd_rpm(df: pd.DataFrame, dr4_map: dict[int, dict]) -> None:
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12.2, 5.2), dpi=170)
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12.2, 5.2), dpi=300)
 
     # Left: Gaia DR4 CMD (M_G vs BP-RP) with no duplicate labels
     cmd_offsets = {
@@ -322,7 +326,7 @@ def render_polished_cmd_rpm(df: pd.DataFrame, dr4_map: dict[int, dict]) -> None:
         "22422+2603": (5, -2),
         "07013+3244": (5, 3),
         "07406+4217": (5, 3),
-        "07211+2233": (5, -8),
+        "07211+2233": (-48, -10),
         "18406+5534": (-46, -12),
         "07231+2350": (-24, -14),
         "04069+2613": (5, 4),
@@ -410,7 +414,7 @@ def render_polished_cmd_rpm(df: pd.DataFrame, dr4_map: dict[int, dict]) -> None:
 
     fig.suptitle("Uncatalogued Gaia DR4 Common-Proper-Motion Systems (N = 11)", fontsize=12.5, fontweight="bold")
     fig.tight_layout()
-    fig.savefig(PLOTS_DIR / "jdso_cmd_rpm.png", dpi=170)
+    fig.savefig(PLOTS_DIR / "jdso_cmd_rpm.png", dpi=300, bbox_inches="tight", pad_inches=0.06)
     plt.close(fig)
     print("[PLOT] Saved polished outputs/plots/jdso_cmd_rpm.png")
 
