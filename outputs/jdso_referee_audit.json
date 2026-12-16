@@ -1,0 +1,19 @@
+{
+  "generated_utc": "2026-12-15T22:13:17.841360+00:00",
+  "elapsed_s": 46.41,
+  "audit_counts": {
+    "input_systems": 11,
+    "hit_WDS_LIVE": 0,
+    "hit_SUPERWIDE": 0,
+    "hit_MSC": 0,
+    "hit_JE19": 0,
+    "rejected_by_extra_audit": 0,
+    "surviving_novel_systems": 11
+  },
+  "hygiene": {
+    "audited_utc": "2026-12-15T22:13:17.841151+00:00",
+    "oversized_files_gt_5mb": [],
+    "secret_hits": [],
+    "ready_for_public_github": true
+  }
+}

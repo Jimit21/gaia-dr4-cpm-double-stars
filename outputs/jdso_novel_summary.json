@@ -1,0 +1,132 @@
+{
+  "generated_utc": "2026-12-15T21:59:50.792615+00:00",
+  "elapsed_s": 333.94,
+  "funnel": {
+    "gaia_dr4_stars_fetched": 24318,
+    "angular_pairs_2p0_to_20_arcsec": 527,
+    "physical_cpm_pairs_found": 354,
+    "already_in_wds": 56,
+    "wds_absent_remaining": 298,
+    "already_in_elbadry2021_of_wds_absent": 264,
+    "wds_eb21_absent_remaining": 34,
+    "already_in_eb18": 5,
+    "already_in_tian20": 21,
+    "already_in_simbad_bin": 0,
+    "already_in_eb18_t20_simbad_remaining": 21,
+    "novel_100pct_pairs": 13
+  },
+  "cones": [
+    {
+      "name": "C01_Lyra_Cygnus",
+      "ra": 285.0,
+      "dec": 40.0,
+      "radius_deg": 2.5,
+      "n_stars": 1879,
+      "source": "cache"
+    },
+    {
+      "name": "C02_Auriga_Lynx",
+      "ra": 105.0,
+      "dec": 35.0,
+      "radius_deg": 2.5,
+      "n_stars": 1656,
+      "source": "cache"
+    },
+    {
+      "name": "C03_Hercules_Lyra",
+      "ra": 275.0,
+      "dec": 32.0,
+      "radius_deg": 2.5,
+      "n_stars": 1667,
+      "source": "cache"
+    },
+    {
+      "name": "C04_Draco_North",
+      "ra": 278.0,
+      "dec": 56.0,
+      "radius_deg": 2.5,
+      "n_stars": 1755,
+      "source": "cache"
+    },
+    {
+      "name": "C05_Lyra_Cygnus_N",
+      "ra": 284.0,
+      "dec": 48.0,
+      "radius_deg": 2.5,
+      "n_stars": 1828,
+      "source": "cache"
+    },
+    {
+      "name": "C06_Ophiuchus_Her",
+      "ra": 270.0,
+      "dec": 22.0,
+      "radius_deg": 2.5,
+      "n_stars": 1750,
+      "source": "cache"
+    },
+    {
+      "name": "C07_Lacerta_And",
+      "ra": 344.0,
+      "dec": 38.0,
+      "radius_deg": 2.5,
+      "n_stars": 1893,
+      "source": "cache"
+    },
+    {
+      "name": "C08_Andromeda_E",
+      "ra": 12.0,
+      "dec": 38.0,
+      "radius_deg": 2.5,
+      "n_stars": 1785,
+      "source": "cache"
+    },
+    {
+      "name": "C09_Perseus_W",
+      "ra": 36.0,
+      "dec": 42.0,
+      "radius_deg": 2.5,
+      "n_stars": 1864,
+      "source": "cache"
+    },
+    {
+      "name": "C10_Taurus_N",
+      "ra": 64.0,
+      "dec": 26.0,
+      "radius_deg": 2.5,
+      "n_stars": 1516,
+      "source": "cache"
+    },
+    {
+      "name": "C11_Lynx_E",
+      "ra": 116.0,
+      "dec": 42.0,
+      "radius_deg": 2.5,
+      "n_stars": 1579,
+      "source": "cache"
+    },
+    {
+      "name": "C12_Gemini_E",
+      "ra": 112.0,
+      "dec": 22.0,
+      "radius_deg": 2.5,
+      "n_stars": 1640,
+      "source": "cache"
+    },
+    {
+      "name": "C13_Pegasus_N",
+      "ra": 340.0,
+      "dec": 28.0,
+      "radius_deg": 2.5,
+      "n_stars": 1830,
+      "source": "cache"
+    },
+    {
+      "name": "C14_Triangulum",
+      "ra": 26.0,
+      "dec": 32.0,
+      "radius_deg": 2.5,
+      "n_stars": 1676,
+      "source": "cache"
+    }
+  ]
+}

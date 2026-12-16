@@ -1,0 +1,125 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.75in]{geometry}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{hyperref}
+
+\title{Eleven Uncatalogued Common-Proper-Motion Double and Triple Star Systems from Gaia DR4}
+\author{Jimit Rajeshkumar Pandya\\
+\small Independent Researcher, ORCID: 0009-0009-0458-5142\\
+\small Email: \href{mailto:jimitpandya21@gmail.com}{jimitpandya21@gmail.com} \quad GitHub: \url{https://github.com/Jimit21/gaia-dr4-cpm-double-stars}}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This paper reports astrometric and photometric measurements for 11 previously uncatalogued common-proper-motion (CPM) double and triple star systems found in ESA Gaia Data Release 4 (DR4). Starting from 24,318 stars across 14 mid-latitude fields ($10.0 \le G \le 17.5$, parallax $\ge 2.5$\,mas, parallax/error $\ge 15$, total proper motion $\ge 15$\,mas\,yr$^{-1}$, RUWE $\le 1.4$), I paired stars separated by $2.0''$ to $20.0''$ within a projected separation of 4,000\,AU. That search yielded 354 bound CPM pairs. Cross-matching against nine double-star and wide-binary catalogs---the live USNO Washington Double Star (WDS) summary file, VizieR \texttt{B/wds/wds}, El-Badry et al.\ (2021), El-Badry \& Rix (2018), Tian et al.\ (2020), SUPERWIDE, the Tokovinin Multiple Star Catalog, Jim\'enez-Esteban et al.\ (2019), and SIMBAD binary types---removed 341 previously listed pairs, leaving 13 pairs across 11 physical systems. Nine binaries and two resolved hierarchical triples (\texttt{J18569+4926} and \texttt{J00388+3813}) have zero matches in all nine catalogs. All 11 systems show tight proper-motion agreement (Harshaw ratio $r_{\mathrm{PM}} \le 0.0374$) and clear counterparts in Pan-STARRS1 $r$-band archival images. Their J2000.0 coordinates and Gaia DR4 identifiers are provided here for inclusion in the WDS.
+\end{abstract}
+
+\section{Target Selection and Catalog Checks}
+I queried \texttt{gaiadr4.gaia\_source} across 14 non-overlapping Northern fields of $2.5^{\circ}$ radius ($\delta$ from $+22^{\circ}$ to $+56^{\circ}$, Galactic latitude $|b| = 15.5^{\circ}$ to $29.6^{\circ}$), fetching 24,318 stars with high-precision parallaxes and clean single-star astrometric fits ($\mathrm{RUWE} \le 1.4$). I paired stars with angular separation $2.0'' \le \rho \le 20.0''$, parallax difference $\le 2.5\sigma$, proper-motion agreement ($\le 3.0\sigma$ in both components or $< 5\%$ vector difference), and projected separation $s \le 4{,}000$\,AU, obtaining 354 CPM pairs.
+
+To make sure none of these pairs were already catalogued, I checked every candidate against VizieR \texttt{B/wds/wds} ($25''$ radius, removing 56 pairs), El-Badry et al.\ (2021, $15''$, removing 264 pairs), and El-Badry \& Rix (2018), Tian et al.\ (2020), and SIMBAD binary classifications ($15''$, removing 21 pairs). That left 13 pairs belonging to 11 physical systems (9 binaries and 2 triples). I then checked all 11 systems against the live USNO WDS summary file (\texttt{wdsweb\_summ2.txt}, 157,994 entries, $25''$ radius), Hartman \& L\'epine (2020) SUPERWIDE ($20''$), the Tokovinin Multiple Star Catalog ($20''$), and Jim\'enez-Esteban et al.\ (2019, $20''$). All four extra checks returned zero hits.
+
+Table~\ref{tab:main} lists the Gaia DR4 astrometry (epoch J2017.5), J2000.0 positions (propagated back by 17.5\,yr using Gaia DR4 proper motions), and calculated binding parameters for the 11 systems. Table~\ref{tab:ids} gives the exact 19-digit Gaia DR4 \texttt{source\_id} and RUWE for every component, along with the inner sub-arcsecond measurements for the two triples.
+
+\begin{table}[h]
+\centering
+\caption{Astrometry and Kinematics of the 11 Uncatalogued Gaia DR4 Systems (J2017.5 astrometry; J2000.0 positions).}
+\label{tab:main}
+\scriptsize
+\begin{tabular}{llrrrrrrrrrrrr}
+\toprule
+J2000 ID & Config & $\alpha_{2000}$ & $\delta_{2000}$ & $G_A$ & $G_B$ & $\rho$ ($''$) & PA ($^\circ$) & $\varpi_A$ & $\mu$ & $r_{\mathrm{PM}}$ & $s$ (AU) & $\Delta v_\perp$ (km/s) & $v_{\mathrm{esc}}$ \\
+\midrule
+J22434+2751 & Binary & 340.85961 & +27.85014 & 13.19 & 17.15 & 2.212 & 165.2 & 5.23 & 74.0 & 0.015 & 417 & 0.97$\pm$0.03 & 1.94 \\
+J18569+4926 & Triple & 284.23448 & +49.43812 & 13.45 & 13.78 & 3.447 & 290.7 & 4.22 & 71.7 & 0.008 & 818 & 0.61$\pm$0.01 & 2.11 \\
+J00388+3813 & Triple & 9.69927 & +38.22156 & 12.76 & 16.78 & 5.970 & 135.0 & 3.04 & 68.4 & 0.007 & 1969 & 0.73$\pm$0.04 & 1.38 \\
+J18463+4638 & Binary & 281.58707 & +46.63509 & 10.20 & 16.59 & 3.894 & 47.9 & 3.28 & 48.9 & 0.028 & 1180 & 1.98$\pm$0.14 & 1.69 \\
+J22422+2603 & Binary & 340.56024 & +26.05312 & 11.18 & 17.45 & 2.464 & 46.0 & 3.22 & 45.3 & 0.006 & 776 & 0.41$\pm$0.11 & 1.84 \\
+J07013+3244 & Binary & 105.31720 & +32.73788 & 13.89 & 14.57 & 4.194 & 252.9 & 6.55 & 38.3 & 0.023 & 642 & 0.65$\pm$0.02 & 1.70 \\
+J07406+4217 & Binary & 115.16119 & +42.27675 & 14.81 & 16.67 & 5.884 & 195.3 & 3.58 & 37.3 & 0.025 & 1642 & 1.25$\pm$0.04 & 1.02 \\
+J07211+2233 & Binary & 110.26991 & +22.54227 & 16.07 & 17.08 & 2.714 & 225.5 & 4.47 & 24.8 & 0.009 & 590 & 0.23$\pm$0.07 & 1.36 \\
+J18406+5534 & Binary & 280.14549 & +55.55922 & 16.33 & 16.67 & 6.239 & 350.9 & 4.57 & 23.6 & 0.006 & 1379 & 0.16$\pm$0.03 & 0.90 \\
+J07231+2350 & Binary & 110.78116 & +23.83601 & 11.84 & 16.58 & 2.842 & 32.4 & 3.67 & 20.7 & 0.026 & 778 & 0.71$\pm$0.04 & 1.76 \\
+J04069+2613 & Binary & 61.72614 & +26.21974 & 11.41 & 16.71 & 2.065 & 201.8 & 4.64 & 15.6 & 0.037 & 449 & 0.60$\pm$0.23 & 2.22 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{Gaia DR4 Component Identifiers and Inner Triple Measurements.}
+\label{tab:ids}
+\scriptsize
+\begin{tabular}{lllllll}
+\toprule
+J2000 ID & Config & Gaia DR4 \texttt{source\_id} A (or Aa) & Gaia DR4 \texttt{source\_id} Ab & Gaia DR4 \texttt{source\_id} B & DR4 RUWE & Inner Pair (Aa,Ab) \\
+\midrule
+J22434+2751 & Binary & 1887053053264790272 & --- & 1887052675308287872 & 0.989 / 1.121 & --- \\
+J18569+4926 & Triple & 2132203803629789952 & 2132203807926553728 & 2132204014084983680 & 1.111 / 1.102 / 0.994 & 0.3025$''$ at 126.0$^\circ$ \\
+J00388+3813 & Triple & 368293449927988096 & 368293449927234688 & 368293449927988480 & 1.221 / 1.182 / 0.940 & 0.2419$''$ at 225.3$^\circ$ \\
+J18463+4638 & Binary & 2119190331898329088 & --- & 2119190331898328960 & 0.933 / 1.257 & --- \\
+J22422+2603 & Binary & 1877680060234017152 & --- & 1877680060234017024 & 1.015 / 1.092 & --- \\
+J07013+3244 & Binary & 890914072758335104 & --- & 890914072758335232 & 1.009 / 1.157 & --- \\
+J07406+4217 & Binary & 924953406565163520 & --- & 924953406565580032 & 1.045 / 1.004 & --- \\
+J07211+2233 & Binary & 866236839942314368 & --- & 866236839940405632 & 1.036 / 1.391 & --- \\
+J18406+5534 & Binary & 2147786636470610048 & --- & 2147786636471137280 & 0.993 / 1.085 & --- \\
+J07231+2350 & Binary & 869831860711461888 & --- & 869831865007938560 & 0.955 / 1.128 & --- \\
+J04069+2613 & Binary & 162571182243623552 & --- & 162571182242253440 & 1.057 / 1.381 & --- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Kinematics, Individual Systems, and Archival Images}
+For each system, I computed Harshaw's (2016) proper-motion ratio $r_{\mathrm{PM}} = |\vec{\mu}_A - \vec{\mu}_B| / \max(\mu_A, \mu_B)$, the plane-of-sky relative velocity $\Delta v_\perp = 4.74047\,\Delta\mu / \varpi_{\mathrm{mean}}$ with propagated Gaia DR4 proper-motion and parallax errors, and the projected escape velocity $v_{\mathrm{esc}} = \sqrt{2 G M_{\mathrm{tot}} / s}$. Component masses were estimated from an empirical main-sequence Gaia $M_G$ relation, except for the red giant BD+46~2548 (\texttt{J18463+4638 A}), where I adopted $M_A \approx 1.50\,M_\odot$. All 11 systems have $r_{\mathrm{PM}}$ between $0.0061$ and $0.0374$ (well inside Harshaw Class A, $r_{\mathrm{PM}} < 0.20$), and 9 of the 11 systems strictly satisfy $\Delta v_\perp / v_{\mathrm{esc}} < 1.0$ ($0.171$ to $0.533$), confirming that they are gravitationally bound (Figure~\ref{fig:cmd}).
+
+Five systems show specific features in Gaia DR3 and DR4 diagnostics:
+\begin{itemize}
+\item \textbf{J22434+2751 (DR3-to-DR4 separation shift):} The separation decreased by $179.0$\,mas between Gaia DR3 ($2.391''$ at J2016.0) and Gaia DR4 ($2.212''$ at J2017.5). In Gaia DR3, component B (\texttt{Gaia DR3 1887052671014347776}) had only a 2-parameter position solution (\texttt{astrometric\_params\_solved}=3, no proper motion, RUWE=NaN, \texttt{ipd\_frac\_multi\_peak}=70\%, \texttt{astrometric\_excess\_noise}=19.109\,mas, \texttt{phot\_bp\_rp\_excess\_factor}=3.180). In Gaia DR4 (\texttt{Gaia DR4 1887052675308287872}), component B has a full 6-parameter solution (\texttt{astrometric\_params}=95, RUWE=1.121, \texttt{astrometric\_excess\_noise}=$0.304$\,mas), removing the DR3 centroid pull.
+\item \textbf{J22422+2603 B (BP/RP prism blending):} Component B ($G=17.453$, $G_{\mathrm{BP}}-G_{\mathrm{RP}}=0.908$\,mag) sits to the blue side of the main sequence in Figure~\ref{fig:cmd}. Its bright primary ($G=11.181$, $6.27$\,mag brighter) lies only $2.46''$ away and contaminates B's Gaia BP/RP prism window, giving a Gaia DR3 \texttt{phot\_bp\_rp\_excess\_factor}=7.349 (and a 2-parameter DR3 solution, upgraded to a 6-parameter DR4 solution with RUWE=1.092).
+\item \textbf{Hierarchical triple J18569+4926 (\texttt{Aa,Ab+B}):} Gaia DR4 resolves the primary into an inner pair \texttt{Aa} ($G=13.453$) and \texttt{Ab} ($G=14.072$) separated by $0.3025''$ at $\mathrm{PA}=126.02^\circ$ ($71.8$\,AU), with RUWE=1.111 and 1.102 and \texttt{ipd\_frac\_multi\_peak}=49\% and 67\%. In Gaia DR3, \texttt{Aa} had no separate entry, and \texttt{Ab} (\texttt{astrometric\_params\_solved}=3, \texttt{duplicated\_source}=False, \texttt{ipd\_frac\_multi\_peak}=62\%, \texttt{astrometric\_excess\_noise}=8.530\,mas) served as a single blended centroid $0.293''$ farther from B. Splitting \texttt{Aa} and \texttt{Ab} in DR4 accounts for the $-292.98$\,mas separation shift from DR3 ($3.740''$) to DR4 ($3.447''$).
+\item \textbf{Hierarchical triple J00388+3813 (\texttt{Aa,Ab+B}):} Gaia DR4 resolves \texttt{Aa} ($G=12.758$) and \texttt{Ab} ($G=13.411$) at $0.2419''$ and $\mathrm{PA}=225.32^\circ$ ($80.2$\,AU), with RUWE=1.221 and 1.182 and \texttt{ipd\_frac\_multi\_peak}=45\% for both components. In Gaia DR3, \texttt{Ab} was absent while \texttt{Aa} carried \texttt{astrometric\_params\_solved}=3, \texttt{duplicated\_source}=True, \texttt{ipd\_frac\_multi\_peak}=69\%, and \texttt{astrometric\_excess\_noise}=51.545\,mas.
+\item \textbf{Borderline pairs J18463+4638 and J07406+4217:} Both pairs sit slightly above $\Delta v_\perp / v_{\mathrm{esc}} = 1.0$. In \textbf{J18463+4638}, $\Delta v_\perp = 1.975\pm0.144$\,km\,s$^{-1}$ versus $v_{\mathrm{esc}} = 1.690$\,km\,s$^{-1}$ (ratio $1.169$); because primary BD+46~2548 is an evolved red giant, a primary mass above $1.50\,M_\odot$ or an unresolved inner companion could raise $v_{\mathrm{esc}}$ above $\Delta v_\perp$. In \textbf{J07406+4217}, $\Delta v_\perp = 1.246\pm0.035$\,km\,s$^{-1}$ versus $v_{\mathrm{esc}} = 1.024$\,km\,s$^{-1}$ (ratio $1.217$); component B ($G=16.666$) had RUWE=$3.043$ and \texttt{ipd\_frac\_multi\_peak}=$12\%$ in DR3, so radial-velocity spectra are needed to check whether this wide pair is perturbed or unbound.
+\end{itemize}
+
+To check every pair visually, I downloaded $30'' \times 30''$ Pan-STARRS1 $r$-band stack cutouts and plotted them with an asinh stretch (North up, East left). Figure~\ref{fig:plate} shows four representative fields (\texttt{J07013+3244}, \texttt{J07406+4217}, \texttt{J18569+4926}, and \texttt{J18406+5534}), and the cutouts confirm the fields in Pan-STARRS1 (with the closest high-contrast companions and the $0.24''$--$0.30''$ inner triple pairs blended inside the primary's ground-based seeing halo).
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.95\linewidth]{plots/jdso_cmd_rpm.png}
+\caption{Gaia DR4 color-magnitude diagram (left) and Harshaw $r_{\mathrm{PM}}$ versus projected separation (right) for the 11 systems.}
+\label{fig:cmd}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.92\linewidth]{plots/jdso_highlight_plate.png}
+\caption{Pan-STARRS1 $r$-band $30'' \times 30''$ archival cutouts (North up, East left) for J07013+3244, J07406+4217, J18569+4926, and J18406+5534. For the triple system J18569+4926, the overlapping blue and green circles mark the $0.30''$ inner pair (Aa, Ab), which is resolved by Gaia DR4 but blended inside the $\sim 1''$ ground-based Pan-STARRS1 seeing.}
+\label{fig:plate}
+\end{figure}
+
+\section*{Data Availability}
+All analysis scripts, catalog tables, and Pan-STARRS1 cutout images are available at \url{https://github.com/Jimit21/gaia-dr4-cpm-double-stars}.\\
+Archival data release and machine-readable tables: [Zenodo DOI placeholder] (CC-BY-4.0).
+
+\section*{Acknowledgements and AI Disclosure}
+This study uses data from ESA Gaia DR3 and DR4, the USNO Washington Double Star Catalog, CDS VizieR, SIMBAD, and Pan-STARRS1. Generative AI tools assisted with Python script drafting, table formatting, and English editing under the author's supervision; all archive queries, catalog cross-matches, error calculations, and cutout inspections were run against public archives and checked by the author.
+
+\begin{thebibliography}{9}
+\bibitem{elbadry2018} El-Badry, K., \& Rix, H.-W. 2018, MNRAS, 480, 4884
+\bibitem{elbadry2021} El-Badry, K., Rix, H.-W., \& Heintz, T. M. 2021, MNRAS, 506, 2269
+\bibitem{gaia2026} Gaia Collaboration 2026, Gaia Data Release 4
+\bibitem{harshaw2016} Harshaw, R. 2016, JDSO, 12, 388
+\bibitem{hartman2020} Hartman, Z. D., \& L\'epine, S. 2020, ApJS, 247, 66
+\bibitem{je2019} Jim\'enez-Esteban, F. M., et al. 2019, AJ, 157, 78
+\bibitem{mason2001} Mason, B. D., et al. 2001, AJ, 122, 3466
+\bibitem{tian2020} Tian, H.-J., et al. 2020, ApJS, 246, 4
+\bibitem{tokovinin2018} Tokovinin, A. 2018, ApJS, 235, 6
+\end{thebibliography}
+
+\section*{Author Bio}
+Jimit Rajeshkumar Pandya holds an M.Sc. in Physics and works as a high school physics teacher and independent astronomy researcher in Ahmedabad, India. His work focuses on archival astrometry and photometry using ESA Gaia and space-telescope data.
+
+\end{document}

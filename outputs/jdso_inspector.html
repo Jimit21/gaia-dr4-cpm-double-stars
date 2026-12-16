@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Gaia DR4 Common-Proper-Motion Systems — JDSO Visual Inspector</title>
+<style>
+  body { font-family: system-ui, -apple-system, sans-serif; margin: 24px; background: #f8fafc; color: #0f172a; }
+  .summary { background: #fff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 14px 18px; margin-bottom: 20px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(365px, 1fr)); gap: 18px; }
+  .card { background: #fff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 14px; }
+  .card img { width: 100%; border-radius: 4px; border: 1px solid #e2e8f0; }
+  .badge { font-size: 12px; background: #dbeafe; color: #1e40af; padding: 2px 7px; border-radius: 10px; }
+  table { width: 100%; border-collapse: collapse; font-size: 12.2px; margin-top: 8px; }
+  td { padding: 3px 4px; border-bottom: 1px solid #f1f5f9; word-break: break-word; }
+</style>
+</head>
+<body>
+  <h1>Uncatalogued Gaia DR4 Common-Proper-Motion Systems (N = 11)</h1>
+  <div class="summary">
+    9-catalog vetted sample (absent from live USNO WDS, VizieR B/wds/wds, El-Badry+2021, El-Badry+2018, Tian+2020, SUPERWIDE, Tokovinin MSC, Jimenez-Esteban+2019, and SIMBAD binaries).
+    All cutouts show 30" x 30" Pan-STARRS1 r-band images stretched with AsinhStretch (North UP, East LEFT).
+  </div>
+  <div style="margin-bottom:20px; display:grid; grid-template-columns: 1fr 1fr; gap: 14px;">
+    <img src="plots/jdso_cmd_rpm.png" style="width:100%;border:1px solid #cbd5e1;border-radius:8px;">
+    <img src="plots/jdso_highlight_plate.png" style="width:100%;border:1px solid #cbd5e1;border-radius:8px;">
+  </div>
+  <div class="grid">
+        <div class="card">
+          <h3>J22434+2751 <span class="badge">Binary</span></h3>
+          <a href="jdso_cutouts/22434+2751.png" target="_blank"><img src="jdso_cutouts/22434+2751.png" alt="J22434+2751"></a>
+          <table>
+            <tr><td><b>Gaia DR4 A / B</b></td><td>1887053053264790272 (G=13.192) / 1887052675308287872 (G=17.154)</td></tr>
+            
+            <tr><td><b>J2000 (A)</b></td><td>340.859610, +27.850144</td></tr>
+            <tr><td><b>DR4 rho / PA</b></td><td>2.2117" / 165.20 deg (417.3 AU)</td></tr>
+            <tr><td><b>DR3-DR4 dRho</b></td><td>-179.00 mas | rPM=0.0145</td></tr>
+            <tr><td><b>Keplerian Bind</b></td><td>dv_perp=0.972 +/- 0.032 km/s | v_esc=1.940 km/s (ratio=0.501)</td></tr>
+            <tr><td><b>SIMBAD</b></td><td>NONE</td></tr>
+          </table>
+        </div>
+        <div class="card">
+          <h3>J18569+4926 <span class="badge">Triple (Aa,Ab+B)</span></h3>
+          <a href="jdso_cutouts/18569+4926.png" target="_blank"><img src="jdso_cutouts/18569+4926.png" alt="J18569+4926"></a>
+          <table>
+            <tr><td><b>Gaia DR4 A / B</b></td><td>2132203803629789952 (G=13.453) / 2132204014084983680 (G=13.777)</td></tr>
+            <tr><td><b>Inner Aa,Ab</b></td><td>2132203803629789952 / 2132203807926553728 (0.3025" @ 126.02 deg, 71.8 AU)</td></tr>
+            <tr><td><b>J2000 (A)</b></td><td>284.234475, +49.438117</td></tr>
+            <tr><td><b>DR4 rho / PA</b></td><td>3.4467" / 290.66 deg (817.6 AU)</td></tr>
+            <tr><td><b>DR3-DR4 dRho</b></td><td>-292.98 mas | rPM=0.0076</td></tr>
+            <tr><td><b>Keplerian Bind</b></td><td>dv_perp=0.610 +/- 0.010 km/s | v_esc=2.107 km/s (ratio=0.290)</td></tr>
+            <tr><td><b>SIMBAD</b></td><td>A:2MASS J18565593+4926184[PM*,*,NIR,Ro*] | B:2MASS J18565593+4926184[PM*,*,NIR,Ro*]</td></tr>
+          </table>
+        </div>
+        <div class="card">
+          <h3>J00388+3813 <span class="badge">Triple (Aa,Ab+B)</span></h3>
+          <a href="jdso_cutouts/00388+3813.png" target="_blank"><img src="jdso_cutouts/00388+3813.png" alt="J00388+3813"></a>
+          <table>
+            <tr><td><b>Gaia DR4 A / B</b></td><td>368293449927988096 (G=12.758) / 368293449927988480 (G=16.782)</td></tr>
+            <tr><td><b>Inner Aa,Ab</b></td><td>368293449927988096 / 368293449927234688 (0.2419" @ 225.32 deg, 80.2 AU)</td></tr>
+            <tr><td><b>J2000 (A)</b></td><td>9.699274, +38.221564</td></tr>
+            <tr><td><b>DR4 rho / PA</b></td><td>5.9697" / 135.00 deg (1969.2 AU)</td></tr>
+            <tr><td><b>DR3-DR4 dRho</b></td><td>-0.14 mas | rPM=0.0068</td></tr>
+            <tr><td><b>Keplerian Bind</b></td><td>dv_perp=0.734 +/- 0.044 km/s | v_esc=1.378 km/s (ratio=0.533)</td></tr>
+            <tr><td><b>SIMBAD</b></td><td>NONE</td></tr>
+          </table>
+        </div>
+        <div class="card">
+          <h3>J18463+4638 <span class="badge">Binary</span></h3>
+          <a href="jdso_cutouts/18463+4638.png" target="_blank"><img src="jdso_cutouts/18463+4638.png" alt="J18463+4638"></a>
+          <table>
+            <tr><td><b>Gaia DR4 A / B</b></td><td>2119190331898329088 (G=10.199) / 2119190331898328960 (G=16.593)</td></tr>
+            
+            <tr><td><b>J2000 (A)</b></td><td>281.587073, +46.635085</td></tr>
+            <tr><td><b>DR4 rho / PA</b></td><td>3.8941" / 47.94 deg (1180.0 AU)</td></tr>
+            <tr><td><b>DR3-DR4 dRho</b></td><td>-1.84 mas | rPM=0.0277</td></tr>
+            <tr><td><b>Keplerian Bind</b></td><td>dv_perp=1.975 +/- 0.144 km/s | v_esc=1.690 km/s (ratio=1.169)</td></tr>
+            <tr><td><b>SIMBAD</b></td><td>A:BD+46  2548[RG*,*,NIR]</td></tr>
+          </table>
+        </div>
+        <div class="card">
+          <h3>J22422+2603 <span class="badge">Binary</span></h3>
+          <a href="jdso_cutouts/22422+2603.png" target="_blank"><img src="jdso_cutouts/22422+2603.png" alt="J22422+2603"></a>
+          <table>
+            <tr><td><b>Gaia DR4 A / B</b></td><td>1877680060234017152 (G=11.181) / 1877680060234017024 (G=17.453)</td></tr>
+            
+            <tr><td><b>J2000 (A)</b></td><td>340.560244, +26.053115</td></tr>
+            <tr><td><b>DR4 rho / PA</b></td><td>2.4641" / 46.01 deg (776.4 AU)</td></tr>
+            <tr><td><b>DR3-DR4 dRho</b></td><td>-0.42 mas | rPM=0.0061</td></tr>
+            <tr><td><b>Keplerian Bind</b></td><td>dv_perp=0.414 +/- 0.106 km/s | v_esc=1.845 km/s (ratio=0.224)</td></tr>
+            <tr><td><b>SIMBAD</b></td><td>A:TYC 2224-178-1[*,NIR]</td></tr>
+          </table>
+        </div>
+        <div class="card">
+          <h3>J07013+3244 <span class="badge">Binary</span></h3>
+          <a href="jdso_cutouts/07013+3244.png" target="_blank"><img src="jdso_cutouts/07013+3244.png" alt="J07013+3244"></a>
+          <table>
+            <tr><td><b>Gaia DR4 A / B</b></td><td>890914072758335104 (G=13.892) / 890914072758335232 (G=14.571)</td></tr>
+            
+            <tr><td><b>J2000 (A)</b></td><td>105.317204, +32.737878</td></tr>
+            <tr><td><b>DR4 rho / PA</b></td><td>4.1940" / 252.88 deg (641.5 AU)</td></tr>
+            <tr><td><b>DR3-DR4 dRho</b></td><td>11.29 mas | rPM=0.0232</td></tr>
+            <tr><td><b>Keplerian Bind</b></td><td>dv_perp=0.649 +/- 0.016 km/s | v_esc=1.695 km/s (ratio=0.383)</td></tr>
+            <tr><td><b>SIMBAD</b></td><td>B:Gaia DR3 890914072758335232[Em*,*]</td></tr>
+          </table>
+        </div>
+        <div class="card">
+          <h3>J07406+4217 <span class="badge">Binary</span></h3>
+          <a href="jdso_cutouts/07406+4217.png" target="_blank"><img src="jdso_cutouts/07406+4217.png" alt="J07406+4217"></a>
+          <table>
+            <tr><td><b>Gaia DR4 A / B</b></td><td>924953406565163520 (G=14.811) / 924953406565580032 (G=16.666)</td></tr>
+            
+            <tr><td><b>J2000 (A)</b></td><td>115.161186, +42.276747</td></tr>
+            <tr><td><b>DR4 rho / PA</b></td><td>5.8840" / 195.26 deg (1642.4 AU)</td></tr>
+            <tr><td><b>DR3-DR4 dRho</b></td><td>-1.37 mas | rPM=0.0252</td></tr>
+            <tr><td><b>Keplerian Bind</b></td><td>dv_perp=1.246 +/- 0.035 km/s | v_esc=1.024 km/s (ratio=1.217)</td></tr>
+            <tr><td><b>SIMBAD</b></td><td>B:Gaia DR3 924953406565580032[Em*,*]</td></tr>
+          </table>
+        </div>
+        <div class="card">
+          <h3>J07211+2233 <span class="badge">Binary</span></h3>
+          <a href="jdso_cutouts/07211+2233.png" target="_blank"><img src="jdso_cutouts/07211+2233.png" alt="J07211+2233"></a>
+          <table>
+            <tr><td><b>Gaia DR4 A / B</b></td><td>866236839942314368 (G=16.073) / 866236839940405632 (G=17.076)</td></tr>
+            
+            <tr><td><b>J2000 (A)</b></td><td>110.269907, +22.542266</td></tr>
+            <tr><td><b>DR4 rho / PA</b></td><td>2.7137" / 225.54 deg (590.4 AU)</td></tr>
+            <tr><td><b>DR3-DR4 dRho</b></td><td>-11.02 mas | rPM=0.0091</td></tr>
+            <tr><td><b>Keplerian Bind</b></td><td>dv_perp=0.232 +/- 0.071 km/s | v_esc=1.356 km/s (ratio=0.171)</td></tr>
+            <tr><td><b>SIMBAD</b></td><td>NONE</td></tr>
+          </table>
+        </div>
+        <div class="card">
+          <h3>J18406+5534 <span class="badge">Binary</span></h3>
+          <a href="jdso_cutouts/18406+5534.png" target="_blank"><img src="jdso_cutouts/18406+5534.png" alt="J18406+5534"></a>
+          <table>
+            <tr><td><b>Gaia DR4 A / B</b></td><td>2147786636470610048 (G=16.333) / 2147786636471137280 (G=16.665)</td></tr>
+            
+            <tr><td><b>J2000 (A)</b></td><td>280.145485, +55.559219</td></tr>
+            <tr><td><b>DR4 rho / PA</b></td><td>6.2389" / 350.93 deg (1378.9 AU)</td></tr>
+            <tr><td><b>DR3-DR4 dRho</b></td><td>0.17 mas | rPM=0.0064</td></tr>
+            <tr><td><b>Keplerian Bind</b></td><td>dv_perp=0.158 +/- 0.028 km/s | v_esc=0.898 km/s (ratio=0.176)</td></tr>
+            <tr><td><b>SIMBAD</b></td><td>NONE</td></tr>
+          </table>
+        </div>
+        <div class="card">
+          <h3>J07231+2350 <span class="badge">Binary</span></h3>
+          <a href="jdso_cutouts/07231+2350.png" target="_blank"><img src="jdso_cutouts/07231+2350.png" alt="J07231+2350"></a>
+          <table>
+            <tr><td><b>Gaia DR4 A / B</b></td><td>869831860711461888 (G=11.841) / 869831865007938560 (G=16.576)</td></tr>
+            
+            <tr><td><b>J2000 (A)</b></td><td>110.781160, +23.836011</td></tr>
+            <tr><td><b>DR4 rho / PA</b></td><td>2.8419" / 32.40 deg (777.6 AU)</td></tr>
+            <tr><td><b>DR3-DR4 dRho</b></td><td>-0.67 mas | rPM=0.0258</td></tr>
+            <tr><td><b>Keplerian Bind</b></td><td>dv_perp=0.709 +/- 0.044 km/s | v_esc=1.761 km/s (ratio=0.403)</td></tr>
+            <tr><td><b>SIMBAD</b></td><td>A:TYC 1909-1044-1[*,NIR]</td></tr>
+          </table>
+        </div>
+        <div class="card">
+          <h3>J04069+2613 <span class="badge">Binary</span></h3>
+          <a href="jdso_cutouts/04069+2613.png" target="_blank"><img src="jdso_cutouts/04069+2613.png" alt="J04069+2613"></a>
+          <table>
+            <tr><td><b>Gaia DR4 A / B</b></td><td>162571182243623552 (G=11.411) / 162571182242253440 (G=16.711)</td></tr>
+            
+            <tr><td><b>J2000 (A)</b></td><td>61.726139, +26.219739</td></tr>
+            <tr><td><b>DR4 rho / PA</b></td><td>2.0648" / 201.82 deg (449.4 AU)</td></tr>
+            <tr><td><b>DR3-DR4 dRho</b></td><td>-0.55 mas | rPM=0.0374</td></tr>
+            <tr><td><b>Keplerian Bind</b></td><td>dv_perp=0.604 +/- 0.231 km/s | v_esc=2.223 km/s (ratio=0.272)</td></tr>
+            <tr><td><b>SIMBAD</b></td><td>NONE</td></tr>
+          </table>
+        </div></div>
+</body>
+</html>
